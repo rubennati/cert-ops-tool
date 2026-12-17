@@ -1,5 +1,5 @@
 # Base image pinned by tag and digest. Dependabot proposes updates to both.
-FROM neilpang/acme.sh:3.1.6@sha256:94a84ef906c6226720cfb837d8eabe2fe05961937ea38a3fed7a654a65c64265
+FROM neilpang/acme.sh:3.1.8@sha256:7b891f6d5740b3bf3a428c23dc322bf66efd68d9691c5f9259c59b6e50fa1ec6
 
 # Pull in Alpine security fixes published after the base image was built.
 RUN apk upgrade --no-cache
